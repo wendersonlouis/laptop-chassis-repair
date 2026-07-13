@@ -80,7 +80,7 @@ reconnected correctly.
 The finished, working laptop shown alongside the original broken shell for
 comparison.
 
-Show Image
+
 
 Outcome
 
